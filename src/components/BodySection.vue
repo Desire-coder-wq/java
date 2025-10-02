@@ -1,28 +1,7 @@
 <template>
-  <main class="body-section">
-    <section class="intro">
-      <h2>Featured Products</h2>
-      <p>Browse our latest collection of amazing items.</p>
-    </section>
-
-    <section class="products">
-      <div class="product-card">
-        <h3>Product 1</h3>
-        <p>High quality item</p>
-        <button>Add to Cart</button>
-      </div>
-      <div class="product-card">
-        <h3>Product 2</h3>
-        <p>Durable and stylish</p>
-        <button>Add to Cart</button>
-      </div>
-      <div class="product-card">
-        <h3>Product 3</h3>
-        <p>Best seller</p>
-        <button>Add to Cart</button>
-      </div>
-    </section>
-  </main>
+  <div>
+    <RouterView />
+  </div>
 </template>
 
 <script>

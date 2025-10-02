@@ -3,6 +3,7 @@
     <HeaderSection />
     <BodySection />
     <FooterSection />
+   <TestVuetify />
   </div>
 </template>
 
@@ -13,7 +14,7 @@ import FooterSection from './components/FooterSection.vue'
 
 export default {
   name: 'App',
-  components: { HeaderSection, BodySection, FooterSection }
+  components: { HeaderSection, BodySection, FooterSection, }
 }
 </script>
 
